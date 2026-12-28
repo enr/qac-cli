@@ -4,6 +4,14 @@
 ![CI Windows](https://github.com/enr/qac-cli/workflows/CI%20Windows/badge.svg)
 [![Download](https://img.shields.io/badge/Download-Last%20release-brightgreen)](https://github.com/enr/qac-cli/releases/latest)
 
+> [!IMPORTANT]
+> This repository is no longer maintained. The `qac` command now lives in
+> [enr/qac](https://github.com/enr/qac), together with the library:
+>
+> ```
+> go install github.com/enr/qac/cmd/qac@latest
+> ```
+
 Command line tool to test _end to end_ other command line tools.
 
 A test plan is written in YAML format.
